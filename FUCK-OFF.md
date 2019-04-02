@@ -45,5 +45,13 @@ Telegram 😂😂😂😂😂😂
 
 申请到的 appid 和 hash 值放到 configh.h 中
 
+***
 
+# 5.
+![](https://github.com/aptx5788/Telegram/blob/public/8888.png)
 
+出现这个问题 回退一下 回退完之后 重新设置一下 config.h 的路径
+
+cd submodules/MtProtoKit
+
+git checkout e4171b4
