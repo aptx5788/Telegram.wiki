@@ -25,3 +25,11 @@ Telegram 😂😂😂😂😂😂
 **`Submodule path 'submodules/MtProtoKit': checked out '515bcf457ac7688b4baa377e5b906f538cd42817'`**
 
 **`Submodule path 'thirdparty/SSignalKit': checked out 'f274dbca868638d585994025e11e460c3726bd21'`**
+
+***
+
+# 3. 
+![](https://github.com/aptx5788/Telegram/blob/public/111.png)
+![](https://github.com/aptx5788/Telegram/blob/public/222.png)
+
+## 在 Finder 里找到，拖进去，全局把 #import “../../config.h” 改成 #import “config.h”
