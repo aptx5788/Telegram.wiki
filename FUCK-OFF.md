@@ -33,3 +33,17 @@ Telegram 😂😂😂😂😂😂
 ![](https://github.com/aptx5788/Telegram/blob/public/222.png)
 
 ## 在 Finder 里找到，拖进去，全局把 #import “../../config.h” 改成 #import “config.h”
+
+***
+
+# 4.
+![](https://github.com/aptx5788/Telegram/blob/public/0000.png)
+
+申请 appid 和 hash 值
+
+![](https://github.com/aptx5788/Telegram/blob/public/1111.png)
+
+申请到的 appid 和 hash 值放到 configh.h 中
+
+
+
